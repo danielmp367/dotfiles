@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "LSP": {
+      "LSP-pyright": {
+        "settings": {
+          // suas configurações aqui
+        }
+      }
+    }
+  }
+}

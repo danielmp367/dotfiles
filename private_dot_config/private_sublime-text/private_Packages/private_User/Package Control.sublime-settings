@@ -1,0 +1,21 @@
+{
+	"bootstrapped": true,
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"A File Icon",
+		"LSP",
+		"LSP-clangd",
+		"LSP-file-watcher-chokidar",
+		"LSP-pyright",
+		"LSP-rust-analyzer",
+		"MarkdownPreview",
+		"Package Control",
+		"RainbowIndent",
+		"TerminalView",
+		"Terminus",
+		"Theme - One Dark",
+	],
+}

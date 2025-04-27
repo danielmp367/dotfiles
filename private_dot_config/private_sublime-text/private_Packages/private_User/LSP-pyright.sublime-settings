@@ -1,0 +1,9 @@
+// Settings in here override those in "LSP-pyright/LSP-pyright.sublime-settings"
+
+{	
+  "env": {
+    "PATH": "$PATH:$HOME/.nvm/versions/node/v22.15.0/bin"
+  }
+
+
+}
