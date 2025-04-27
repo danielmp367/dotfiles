@@ -1,0 +1,42 @@
+{
+    "workbench.iconTheme": "symbols",
+    "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.lineHeight": 1.8,
+    "editor.fontLigatures": true,
+    "editor.rulers": [80, 120],
+    "workbench.activityBar.location": "hidden",
+    "editor.fontSize": 14,
+    "breadcrumbs.enabled": false,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "workbench.startupEditor": "newUntitledFile",
+    "workbench.statusBar.visible": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.stickyScroll.enabled": false,
+    "python.defaultInterpreterPath": "/home/daniel/.env/komi",
+ 
+    "workbench.colorCustomizations": {
+
+    "editorIndentGuide.activeBackground1": "#ffc400",
+    "editorIndentGuide.activeBackground2": "#ff0000",
+    "editorIndentGuide.activeBackground3": "#a51283",
+    "editorIndentGuide.activeBackground4": "#ff8c00",
+    "editorIndentGuide.activeBackground5": "#ffc400",
+    "editorIndentGuide.activeBackground6": "#ffc400",
+
+           // non-active indent guide colors
+    "editorIndentGuide.background1": "#0066ff",
+    "editorIndentGuide.background2": "#00e5ff",
+    "editorIndentGuide.background3": "#00e5ff",
+    "editorIndentGuide.background4": "#00e5ff",
+    "editorIndentGuide.background5": "#00e5ff",
+    "editorIndentGuide.background6": "#00e5ff"
+  },
+  "workbench.colorTheme": "One Dark Pro Night Flat"
+}
