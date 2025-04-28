@@ -1,0 +1,51 @@
+#!/bin/bash
+
+ENV_DIR="$HOME/.env"
+
+virtual() {
+	
+
+	[[ ! -e "$ENV_DIR" ]] && mkdir "$ENV_DIR"
+
+	for var in ${@}; do
+	 
+		 case "$1" in 
+		 	"ls") 
+				ls "$ENV_DIR"
+				shift;;
+			"cr") 
+				shift
+				python3 -m venv "$ENV_DIR/$1"
+				shift ;;
+			"a")
+				shift
+				. "$ENV_DIR/$1/bin/activate"
+				;;
+			"d")
+				deactivate ;;
+			"rm")
+				shift
+				rm -rf "$ENV_DIR/$1"
+				shift
+				;;
+			"*")
+				echo "Error !"
+				;;
+		esac
+	done
+}
+
+aenv() {
+	[[ -e "$ENV_DIR/$1" ]] && . "$ENV_DIR/$1/bin/activate"
+}
+
+cr() {
+	python3 -m venv "$ENV_DIR/$1"
+}
+
+lsenv() {
+	ls "$ENV_DIR"
+}
+denv() {
+	deactivate
+}
