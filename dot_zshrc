@@ -105,7 +105,9 @@ source $ZSH/oh-my-zsh.sh
 
 
 
-. ~/virtual
+if [ -e "$HOME/.bash_functions/virtual" ]; then 
+  . ~/.bash_functions/virtual 
+fi
 
 alias history='cat ~/.zsh_history  | cut -d";" -f2 | fzf | xclip -selection clipboard'
 alias fetch='fastfetch'
