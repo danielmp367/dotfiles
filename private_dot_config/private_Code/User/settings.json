@@ -4,7 +4,7 @@
     "editor.lineHeight": 1.8,
     "editor.fontLigatures": true,
     "editor.rulers": [80, 120],
-    "workbench.activityBar.location": "hidden",
+    "workbench.activityBar.location": "bottom",
     "editor.fontSize": 14,
     "breadcrumbs.enabled": false,
     "files.autoSave": "afterDelay",
@@ -17,6 +17,8 @@
         "markdown": false,
         "scminput": false
     },
+    "workbench.tree.indent": 12,
+    "editor.formatOnSave": true,
     "security.workspace.trust.untrustedFiles": "open",
     "editor.stickyScroll.enabled": false,
     "python.defaultInterpreterPath": "/home/daniel/.env/komi",
