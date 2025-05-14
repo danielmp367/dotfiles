@@ -36,16 +36,38 @@ virtual() {
 }
 
 aenv() {
-	[[ -e "$ENV_DIR/$1" ]] && . "$ENV_DIR/$1/bin/activate"
-}
+	if  [[ -z "$1" ]] ; then
+		[[ -e "./.env/bin/activate" ]] && . "./.env/bin/activate" || echo ".env não encontrada !!"
+	else
+		[[ -e "$ENV_DIR/$1/bin/activate" ]] && . "$ENV_DIR/$1/bin/activate" || echo "Env: $1 não encontrada !!"
+	fi
+}	
 
 cr() {
-	python3 -m venv "$ENV_DIR/$1"
+	if [[ -z "$1" ]]; then
+		python3 -m venv .env
+	else
+		python3 -m venv "$ENV_DIR/$1"
+	fi
 }
+
+cra() {
+	cr "$1"
+	aenv "$1"
+}
+
 
 lsenv() {
 	ls "$ENV_DIR"
 }
 denv() {
 	deactivate
+}
+
+rmenv() {
+	if [ -z "$1" ]; then
+		[[ -e ".env/bin/activate" ]] && rm -rf ".env"  
+	else
+		[[ -e "$ENV_DIR/$1" ]] && rm -rf "$ENV_DIR/$1"
+	fi
 }
