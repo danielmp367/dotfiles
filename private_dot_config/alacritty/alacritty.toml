@@ -1,0 +1,23 @@
+import = [
+  "~/.config/alacritty/keybings.toml",
+  "~/.config/alacritty/theme.toml",
+]
+[window]
+
+opacity = 0.9
+dimensions = {columns = 90, lines = 24}
+dynamic_padding = true
+dynamic_title = true
+#resize_increments = true
+
+
+[font]
+
+normal = { family = "JetBrains Mono"}
+size = 10.0
+offset.x = 0
+offset.y = 4 
+
+[cursor]
+
+
