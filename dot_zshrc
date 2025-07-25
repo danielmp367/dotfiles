@@ -103,11 +103,19 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-
+# eval "$(starship init zsh)"
 
 if [ -e "$HOME/.bash_functions/virtual" ]; then 
   . ~/.bash_functions/virtual 
 fi
+
+create_folder() {
+  if [[ ! -e "$1" ]]; then
+    mkdir -pv "$1" && cd "$1"
+  else 
+    echo "$1 já existe !"
+  fi
+}
 
 alias history='cat ~/.zsh_history  | cut -d";" -f2 | fzf | xclip -selection clipboard'
 alias fetch='fastfetch'
@@ -116,7 +124,8 @@ alias neofetch='fetch'
 alias l='/usr/bin/ls'
 alias ll='ls -lha'
 alias ls='exa --icons'
-alias you='yt-dlp -f"bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best"'
+alias you='yt-dlp -f"bestvideo+bestaudio/best[ext=mp4]/best"'
+alias md=create_folder
 
 
 
@@ -130,3 +139,8 @@ bindkey -s '^K' 'ls -alh\n'
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+[ -e "$HOME/.cargo/env" ] && \. "$HOME/.cargo/env"
+
+
+
+export PATH=/home/daniel/.local/bin:/home/daniel/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/daniel/.dotnet/tools
