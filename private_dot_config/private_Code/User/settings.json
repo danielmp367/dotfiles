@@ -47,5 +47,16 @@
     "chat.agent.enabled": false,
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "workbench.commandPalette.experimental.enableNaturalLanguageSearch": false,
-    "workbench.cloudChanges.continueOn": "off"
+    "workbench.cloudChanges.continueOn": "off",
+    "rust-analyzer.cargo.buildScripts.enable": true,
+    "rust-analyzer.procMacro.enable": true,
+    "rust-analyzer.files.excludeDirs": [
+        "target",
+        "node_modules"
+    ],
+    "rust-analyzer.diagnostics.messageDelay": 500,
+    "rust-analyzer.highlightRelated.references.enable": false,
+    "rust-analyzer.server.extraEnv": {
+        "RA_LOG": "warn"
+    }
 }
