@@ -117,6 +117,11 @@ create_folder() {
   fi
 }
 
+yoump3() {
+  yt-dlp -i --extract-audio --audio-format mp3 --audio-quality 0 --yes-playlist "$1" -o  "%(title)s.%(ext)s"
+}
+
+
 alias history='cat ~/.zsh_history  | cut -d";" -f2 | fzf | xclip -selection clipboard'
 alias fetch='fastfetch'
 alias neofetch='fetch'
@@ -126,7 +131,7 @@ alias ll='ls -lha'
 alias ls='exa --icons'
 alias you='yt-dlp -f"bestvideo+bestaudio/best[ext=mp4]/best"'
 alias md=create_folder
-
+alias upsh="exec $SHELL"
 
 
 bindkey '^[[1;5D' backward-word
@@ -144,3 +149,7 @@ export NVM_DIR="$HOME/.nvm"
 
 
 export PATH=/home/daniel/.local/bin:/home/daniel/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/daniel/.dotnet/tools
+
+eval "$(mise activate zsh)"
+
+
