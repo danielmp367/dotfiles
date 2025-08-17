@@ -147,9 +147,15 @@ export NVM_DIR="$HOME/.nvm"
 [ -e "$HOME/.cargo/env" ] && \. "$HOME/.cargo/env"
 
 
+if [ -e "$HOME/.local/bin" ] ; then 
+  export PATH="$PATH:$HOME/.local/bin"
+fi
 
-export PATH=/home/daniel/.local/bin:/home/daniel/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/daniel/.dotnet/tools
+if [ -e "$HOME/.cargo/bin" ] ; then 
+  export PATH="$PATH:$HOME/.cargo/bin"
+fi
 
-eval "$(mise activate zsh)"
-
+if command -v mise ; then
+  echo "mise instalado !"
+fi
 
