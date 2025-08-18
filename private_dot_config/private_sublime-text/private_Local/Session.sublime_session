@@ -1,0 +1,649 @@
+{
+	"file_history":
+	[
+		"/usr/include/stdio.h",
+		"/home/daniel/.profile",
+		"/home/daniel/.bash_profile",
+		"/home/daniel/lang/c-c++/aom/aom/aom_integer.h",
+		"/home/daniel/lang/c-c++/aom/aom/aom_codec.h",
+		"/home/daniel/lang/c-c++/aom/aom/aom_decoder.h",
+		"/home/daniel/lang/shellscript/snapshoter.sh",
+		"/home/daniel/.local/share/Steam/steamapps/common/Stardew Valley/smapi-internal/config.json",
+		"/home/daniel/.local/share/Steam/userdata/1693556144/413150/remotecache.vdf",
+		"/mnt/daniel/SNAPSHOTS/2025-08-17_15-24-24/rsync-log",
+		"/home/daniel/Downloads/main.rs",
+		"/home/daniel/lang/install",
+		"/home/daniel/.config/sublime-text/Packages/TerminalView/TerminalView.hidden-tmTheme",
+		"/home/daniel/.config/sublime-text/Packages/User/TerminalView.hidden-tmTheme",
+		"/home/daniel/.config/sublime-text/Packages/Default/Preferences.sublime-settings",
+		"/home/daniel/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/home/daniel/Área de trabalho/NARUTO SHIPPUDEN Ultimate Ninja STORM 2.desktop"
+	],
+	"folder_history":
+	[
+		"/home/daniel/lang/c-c++/aom",
+		"/home/daniel/lang/omakub"
+	],
+	"last_version": 4200,
+	"last_window_id": 5,
+	"log_indexing": false,
+	"next_update_check": 1755564179,
+	"settings":
+	{
+		"new_window_full_screen": false,
+		"new_window_height": 0.0,
+		"new_window_maximized": true,
+		"new_window_position":
+		[
+			0.0,
+			27.0
+		],
+		"new_window_settings":
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"Package Control: ",
+						"Package Control: Install Package"
+					],
+					[
+						"Package Control: ins",
+						"Package Control: Install Package"
+					],
+					[
+						"Package Control: isnt",
+						"Package Control: Install Package"
+					]
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/home/daniel/lang/c-c++/aom/third_party/vector/vector.h",
+				"/home/daniel/lang/c-c++/aom/third_party/vector/vector.c",
+				"/usr/include/stdio.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_integer.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_codec.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_decoder.h",
+				"/home/daniel/.bash_profile",
+				"/home/daniel/.profile",
+				"/home/daniel/lang/shellscript/snapshoter.sh",
+				"/home/daniel/.local/share/Steam/steamapps/common/Stardew Valley/smapi-internal/config.json",
+				"/home/daniel/.local/share/Steam/userdata/1693556144/413150/remotecache.vdf",
+				"/mnt/daniel/SNAPSHOTS/2025-08-17_15-24-24/rsync-log",
+				"/home/daniel/Downloads/main.rs",
+				"/home/daniel/lang/install",
+				"/home/daniel/Área de trabalho/NARUTO SHIPPUDEN Ultimate Ninja STORM 2.desktop"
+			],
+			"find":
+			{
+				"height": 0.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"incremental_find":
+			{
+				"height": 0.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"menu_visible": true,
+			"output.LSP Log Panel":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.diagnostics":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.mdpopups":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"replace":
+			{
+				"height": 0.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"vec",
+						"third_party/vector/vector.c"
+					]
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 254.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			}
+		},
+		"new_window_width": 0.0
+	},
+	"windows":
+	[
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"buffers":
+			[
+				{
+					"file": "/home/daniel/lang/c-c++/aom/third_party/vector/vector.c",
+					"settings":
+					{
+						"buffer_size": 15430,
+						"line_ending": "Unix"
+					},
+					"undo_stack":
+					[
+					]
+				},
+				{
+					"file": "/home/daniel/lang/c-c++/aom/apps/aomdec.c",
+					"settings":
+					{
+						"buffer_size": 36522,
+						"line_ending": "Unix"
+					}
+				},
+				{
+					"file": "/home/daniel/lang/c-c++/aom/third_party/vector/vector.h",
+					"settings":
+					{
+						"buffer_size": 4739,
+						"line_ending": "Unix"
+					},
+					"undo_stack":
+					[
+					]
+				}
+			],
+			"build_system": "",
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"Package Control: ",
+						"Package Control: Install Package"
+					],
+					[
+						"Package Control: ins",
+						"Package Control: Install Package"
+					],
+					[
+						"Package Control: isnt",
+						"Package Control: Install Package"
+					]
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"expanded_folders":
+			[
+				"/home/daniel/lang/c-c++/aom"
+			],
+			"file_history":
+			[
+				"/usr/include/stdio.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_integer.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_codec.h",
+				"/home/daniel/lang/c-c++/aom/aom/aom_decoder.h",
+				"/home/daniel/.bash_profile",
+				"/home/daniel/.profile",
+				"/home/daniel/lang/shellscript/snapshoter.sh",
+				"/home/daniel/.local/share/Steam/steamapps/common/Stardew Valley/smapi-internal/config.json",
+				"/home/daniel/.local/share/Steam/userdata/1693556144/413150/remotecache.vdf",
+				"/mnt/daniel/SNAPSHOTS/2025-08-17_15-24-24/rsync-log",
+				"/home/daniel/Downloads/main.rs",
+				"/home/daniel/lang/install",
+				"/home/daniel/Área de trabalho/NARUTO SHIPPUDEN Ultimate Ninja STORM 2.desktop"
+			],
+			"find":
+			{
+				"height": 0.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"folders":
+			[
+				{
+					"path": "/home/daniel/lang/c-c++/aom"
+				}
+			],
+			"groups":
+			[
+				{
+					"sheets":
+					[
+						{
+							"buffer": 0,
+							"file": "/home/daniel/lang/c-c++/aom/third_party/vector/vector.c",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 15430,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										13893,
+										13893
+									]
+								],
+								"settings":
+								{
+									"auto_complete_triggers":
+									[
+										{
+											"characters": "<",
+											"selector": "text.html, text.xml"
+										},
+										{
+											"rhs_empty": true,
+											"selector": "punctuation.accessor"
+										},
+										{
+											"characters": ".<>:\"/*",
+											"selector": "punctuation.accessor | (meta.preprocessor.include string - punctuation.definition.string.end)",
+											"server": "clangd"
+										}
+									],
+									"lsp_active": true,
+									"lsp_uri": "file:///home/daniel/lang/c-c%2B%2B/aom/third_party/vector/vector.c",
+									"show_definitions": false,
+									"syntax": "Packages/C++/C.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 11891.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 2,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 1,
+							"file": "/home/daniel/lang/c-c++/aom/apps/aomdec.c",
+							"semi_transient": true,
+							"settings":
+							{
+								"buffer_size": 36522,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										0,
+										0
+									]
+								],
+								"settings":
+								{
+									"auto_complete_triggers":
+									[
+										{
+											"characters": "<",
+											"selector": "text.html, text.xml"
+										},
+										{
+											"rhs_empty": true,
+											"selector": "punctuation.accessor"
+										},
+										{
+											"characters": ".<>:\"/*",
+											"selector": "punctuation.accessor | (meta.preprocessor.include string - punctuation.definition.string.end)",
+											"server": "clangd"
+										}
+									],
+									"lsp_active": true,
+									"lsp_uri": "file:///home/daniel/lang/c-c%2B%2B/aom/apps/aomdec.c",
+									"show_definitions": false,
+									"syntax": "Packages/C++/C.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 108.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 1,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 2,
+							"file": "/home/daniel/lang/c-c++/aom/third_party/vector/vector.h",
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 4739,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										3906,
+										3906
+									]
+								],
+								"settings":
+								{
+									"auto_complete_triggers":
+									[
+										{
+											"characters": "<",
+											"selector": "text.html, text.xml"
+										},
+										{
+											"rhs_empty": true,
+											"selector": "punctuation.accessor"
+										},
+										{
+											"characters": ".<>:\"/*",
+											"selector": "punctuation.accessor | (meta.preprocessor.include string - punctuation.definition.string.end)",
+											"server": "clangd"
+										}
+									],
+									"lsp_active": true,
+									"lsp_uri": "file:///home/daniel/lang/c-c%2B%2B/aom/third_party/vector/vector.h",
+									"show_definitions": false,
+									"syntax": "Packages/C++/C++.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 1655.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
+							"stack_multiselect": false,
+							"type": "text"
+						}
+					]
+				}
+			],
+			"incremental_find":
+			{
+				"height": 0.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"layout":
+			{
+				"cells":
+				[
+					[
+						0,
+						0,
+						1,
+						1
+					]
+				],
+				"cols":
+				[
+					0.0,
+					1.0
+				],
+				"rows":
+				[
+					0.0,
+					1.0
+				]
+			},
+			"menu_visible": true,
+			"output.LSP Log Panel":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.diagnostics":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"output.mdpopups":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"position": "0,1,0,0,0,0,0,1360,708,2384,768,0",
+			"project": "",
+			"replace":
+			{
+				"height": 0.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+					[
+						"vec",
+						"third_party/vector/vector.c"
+					]
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"selected_group": 0,
+			"settings":
+			{
+				"lsp_show_inlay_hints": false
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 254.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			},
+			"window_id": 5,
+			"workspace_name": ""
+		}
+	],
+	"workspaces":
+	{
+		"recent_workspaces":
+		[
+		]
+	}
+}

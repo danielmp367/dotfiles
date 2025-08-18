@@ -1,14 +1,14 @@
 {
 	"theme": "Adaptive.sublime-theme",
-	"color_scheme": "Packages/Theme - One Dark/Widget - One Dark.tmTheme",
+	"color_scheme": "One Dark.sublime-color-scheme",
 	"font_face": "JetBrains Mono Medium",
-	"font_size": 10,
+	"font_size": 10.4,
 	"rulers": [80, 120],
 	"line_padding_top": 2,
 	"line_padding_bottom": 2,
 	"update_check": false,
 	"folder_exclude_patterns": [".svn", ".git", ".hg", "CVS", ".Trash*", "venv", ".env", ".venv"],
-	"index_files": true,
+	"index_files": false,
 
 	"ignored_packages":
 	[
